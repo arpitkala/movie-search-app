@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #0d1117;
+  color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  text-align: center;
+  padding: 20px 0;
+  background: linear-gradient(90deg, #0d47a1, #1976d2);
+  color: white;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  flex-wrap: wrap;
+  background-color: #121826;
+}
+
+.search-bar input,
+.search-bar select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1em;
+}
+
+#searchBtn {
+  padding: 10px 20px;
+  background: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#searchBtn:hover {
+  background: #1976d2;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.movie-card {
+  background: #1f2633;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #2196f3;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.movie-info h3 {
+  font-size: 1.1rem;
+  color: #00bcd4;
+}
+
+.movie-info p {
+  font-size: 0.9rem;
+  color: #bbb;
+  margin-top: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0b0f17;
+  margin-top: auto;
+  font-size: 0.9em;
+  color: #aaa;
+}
+.load-more {
+  display: block;
+  margin: 30px auto 50px;
+  padding: 12px 28px;
+  background: #2196f3;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.load-more:hover {
+  background: #1976d2;
+  box-shadow: 0 0 15px #2196f3;
+}
